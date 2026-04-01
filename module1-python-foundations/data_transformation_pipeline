@@ -1,0 +1,27 @@
+Data Sources
+     │
+     ▼
+Data Ingestion
+     │
+     ▼
+Data Validation and Cleaning
+     |
+     │      Missing values
+     |      Duplicate rows
+     |      Incorrect types
+     |      Invalid ranges
+     |      Schema validation
+     ▼
+Transformation / Feature Engineering
+     │
+     ▼
+Storage (Data Warehouse / Files)
+     │
+     ▼
+EDA / Modeling
+     │
+     ▼
+Insights
+     │
+     ▼
+Visualization / Reports

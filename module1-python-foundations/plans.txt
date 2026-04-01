@@ -1,0 +1,14 @@
+March-14 to March-20
+
+Saturday, Sunday:
+    - Different types of charts
+    - Seaborn and matplotlib
+    - Quiz
+
+Monday to Friday:
+    - New material about text data
+    - Continuing EDA 
+        - Data imputation
+        - Handling outliers
+    - Quiz
+    - Project

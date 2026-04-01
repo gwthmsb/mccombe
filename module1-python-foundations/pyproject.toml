@@ -1,0 +1,14 @@
+[project]
+name = "module1-python-foundations"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "icecream>=2.1.10",
+    "matplotlib>=3.10.8",
+    "nltk>=3.9.3",
+    "numpy>=2.4.2",
+    "pandas>=3.0.1",
+    "seaborn>=0.13.2",
+]

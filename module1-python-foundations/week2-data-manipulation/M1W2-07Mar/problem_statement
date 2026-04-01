@@ -1,0 +1,15 @@
+
+Context
+The movie rating system that film buffs know today has been around for over 50 years. Over the years, the cultural standards and norms have changed and so have movie ratings. However, even today the process of rating a film remains a closely guarded industry secret.
+
+
+Objective
+MovieLens is a company in the internet and entertainment domain that has an online database of information related to films, television series, online streaming content – including cast, production crew, trivia, ratings, and fan and critical reviews. You have been hired as a Data Scientist for the company. You have been provided with the following three datasets, asked to carry out a detailed analysis of the data, and come up with some meaningful insights which will help the company to address their users in a better way.
+
+ 
+
+Key steps to be performed
+Import all the necessary packages
+Read all the datasets into pandas dataframes
+Get a brief overview of the datasets
+Explore the datasets to come up with useful insights
