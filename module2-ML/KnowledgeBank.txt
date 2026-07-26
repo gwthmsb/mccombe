@@ -1,0 +1,41 @@
+Week 1:
+    - LR objectives
+        - To predict a value of a outcome
+        - Find the key drivers of the outcome
+    - Relation characteristics
+        - Gradation
+        - Strength of the relationships
+        - Quantitative measure of the relationships(Correleations)
+    - Simple Linear regression 
+    - Error metrics
+        - MAE
+        - MSE
+        - RMSE
+        - R2 
+        - Adjusted R2
+        - Median Absolute Error
+    - Categorical variables
+        - Nominal
+        - Original
+    
+    
+PENDING:
+    - Other linear regression models
+        - Ridge
+        - Lasso
+        - ElasticNet
+    - Imputers
+    - Encoders
+        - Label Encoder
+        - One-hot encoder
+    - Cross val score
+    - Grid search CV
+    - Pipelines
+
+
+Week 2:
+
+
+PENDING:
+    - Decision trees
+    - sklearn libs for DT

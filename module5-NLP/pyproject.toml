@@ -1,0 +1,20 @@
+[project]
+name = "module5-nlp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fasttext==0.9.3",
+    "gensim==4.3.3",
+    "matplotlib==3.10.0",
+    "missingno>=0.5.2",
+    "nltk==3.9.1",
+    "numpy==1.26.4",
+    "pandas==2.2.2",
+    "scikit-learn==1.6.1",
+    "seaborn==0.13.2",
+    "spacy>=3.8.14",
+    "unidecode>=1.4.0",
+    "zeugma>=0.49",
+]

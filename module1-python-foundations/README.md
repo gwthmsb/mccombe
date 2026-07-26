@@ -14,6 +14,7 @@ EDA:
     https://humansofdata.atlan.com/2018/03/when-delete-outliers-dataset/
     https://machinelearningmastery.com/handle-missing-data-python/
     https://builtin.com/articles/1-5-iqr-rule#:~:text=The%20interquartile%20(IQR)%20method%20of,bound%20quartile%20is%20an%20outlier.
+    https://medium.com/@tarangds/a-comprehensive-guide-to-data-imputation-techniques-strategies-and-best-practices-152a10fee543
 
 
 Univariate, Bivariate, multivariate

@@ -11,6 +11,9 @@ wheels/
 
 # Tutorials
 tutorials/
+
+# Projects
+project/
  
 # IDEs
 .vscode/
